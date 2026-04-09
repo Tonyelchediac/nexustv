@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/nexustv/static/css/main.c606408c.css",
+    "main.js": "/nexustv/static/js/main.d83d25bd.js",
+    "static/js/453.1c2d9d83.chunk.js": "/nexustv/static/js/453.1c2d9d83.chunk.js",
+    "index.html": "/nexustv/index.html",
+    "main.c606408c.css.map": "/nexustv/static/css/main.c606408c.css.map",
+    "main.d83d25bd.js.map": "/nexustv/static/js/main.d83d25bd.js.map",
+    "453.1c2d9d83.chunk.js.map": "/nexustv/static/js/453.1c2d9d83.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c606408c.css",
+    "static/js/main.d83d25bd.js"
+  ]
+}
